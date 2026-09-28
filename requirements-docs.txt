@@ -1,0 +1,4 @@
+# Dependencies for the documentation site (see mkdocs.yml).
+# Build locally with:  pip install -r requirements-docs.txt && mkdocs serve
+mkdocs-material==9.7.7
+mkdocs-same-dir==0.1.5

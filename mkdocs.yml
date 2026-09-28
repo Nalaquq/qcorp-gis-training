@@ -1,0 +1,257 @@
+site_name: Q-Corp GIS Training
+site_description: >-
+  Community GIS training for river monitoring in Quinhagak, Alaska — a partnership
+  between Qanirtuuq Incorporated, Nalaquq LLC, and the University of Arkansas.
+site_url: https://nalaquq.github.io/qcorp-gis-training/
+site_author: Nalaquq LLC
+
+repo_url: https://github.com/Nalaquq/qcorp-gis-training
+repo_name: Nalaquq/qcorp-gis-training
+edit_uri: edit/main/
+
+copyright: >-
+  Training materials CC BY-NC-SA 4.0 &middot; Code MIT &middot;
+  NSF CIVIC Award #2527256
+
+# The docs live next to the code, in the same folders GitHub renders them from,
+# so the repo stays browsable on GitHub. mkdocs-same-dir makes docs_dir: . legal.
+docs_dir: .
+site_dir: site
+
+plugins:
+  - same-dir
+  - search
+
+theme:
+  name: material
+  logo: assets/theme/logo.png
+  favicon: assets/theme/favicon.png
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+
+extra_css:
+  - assets/theme/stylesheets/qcorp.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Nalaquq
+      name: Nalaquq on GitHub
+    - icon: material/school
+      link: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2527256
+      name: NSF Award #2527256
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.keys
+  - pymdownx.smartsymbols
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+  - pymdownx.inlinehilite
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# Everything that should not become a page or be copied into the built site.
+# Paths are gitignore-style; a leading slash anchors to the repo root.
+exclude_docs: |
+  /.venv/
+  /site/
+  /.github/
+  /README.md
+  /README_ISSUES.md
+  /LICENSE*
+  /convert-map-to-png.sh
+  /create_module.sh
+  scripts/rivers_no_ocean/
+  scripts/rivers_only_final/
+  scripts/river_systems_output/
+  scripts/*.txt
+  assets/README.md
+  case-studies/README.md
+  data-samples/README.md
+  docs/README.md
+  resources/README.md
+  videos/README.md
+  workflows/README.md
+  modules/02-field-data-collection/lessons/02-offline-maps.md
+  **/*.tif
+  **/*.ai
+  **/*.eps
+  **/*.gif
+  **/.gitkeep
+
+not_in_nav: |
+  modules/05-cartography/resources/
+  modules/02-field-data-collection/resources/
+
+validation:
+  omitted_files: info
+  absolute_links: info
+  unrecognized_links: info
+  anchors: info
+
+nav:
+  - Home: index.md
+  - Modules:
+      - modules/README.md
+      - 1 · ArcGIS Online Basics:
+          - modules/01-arcgis-online-basics/README.md
+          - Lessons:
+              - modules/01-arcgis-online-basics/lessons/lesson1_getting_started.md
+              - modules/01-arcgis-online-basics/lessons/lesson2_satellite.md
+              - modules/01-arcgis-online-basics/lessons/lesson3_web_maps.md
+              - modules/01-arcgis-online-basics/lessons/lesson4_storymaps.md
+              - modules/01-arcgis-online-basics/lessons/lessons_5_6.md
+          - Activities:
+              - modules/01-arcgis-online-basics/activities/module1_activities.md
+              - modules/01-arcgis-online-basics/activities/gravel_pit_activity.md
+          - For instructors:
+              - modules/01-arcgis-online-basics/instructor_notes/module1_instructor_notes.md
+      - 2 · Field Data Collection:
+          - modules/02-field-data-collection/README.md
+          - Lessons:
+              - modules/02-field-data-collection/lessons/01-survey-design.md
+              - modules/02-field-data-collection/lessons/03-dgnss-field-collection.md
+              - modules/02-field-data-collection/lessons/04-handheld-garmin-collection.md
+              - modules/02-field-data-collection/lessons/terminology.md
+          - Activities:
+              - modules/02-field-data-collection/activities/activity-01-survey-design.md
+              - modules/02-field-data-collection/activities/activity-01-checklist.md
+              - modules/02-field-data-collection/activities/activity-05-garmin-data-transfer.md
+              - modules/02-field-data-collection/activities/activity-06-swot-ground-truthing.md
+          - For instructors:
+              - modules/02-field-data-collection/assessment/rubric.md
+              - modules/02-field-data-collection/videos/video-index.md
+      - 3 · Digitizing Paper Maps:
+          - modules/03-digitizing-paper-maps/README.md
+          - Lessons:
+              - modules/03-digitizing-paper-maps/lessons/lesson1_photography.md
+              - modules/03-digitizing-paper-maps/lessons/lesson2_file_formats.md
+              - modules/03-digitizing-paper-maps/lessons/lesson3_georeferencing.md
+              - modules/03-digitizing-paper-maps/lessons/lesson4_grid_overlays.md
+              - modules/03-digitizing-paper-maps/lessons/lesson5_uploading.md
+              - modules/03-digitizing-paper-maps/lessons/lesson6_organization.md
+      - 4 · Spatial Analysis in ArcGIS Pro:
+          - modules/04-spatial-analysis-arcgis-pro/README.md
+          - Lessons:
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson1_projections.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson2_adding_content.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson3_data_management.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson4_symbology.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson5_creating_features.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson6_buffers.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson7_spatial_tools.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson8_raster_data.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson9_graphics.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson11_creating_layers.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson12_edit_tools.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson13_attribute_fields_geometry.md
+              - modules/04-spatial-analysis-arcgis-pro/lessons/lesson14_exporting.md
+          - Activities:
+              - modules/04-spatial-analysis-arcgis-pro/activities/activity-07-rusting-rivers.md
+              - modules/04-spatial-analysis-arcgis-pro/activities/activity-08-noaa-lidar-dem.md
+              - modules/04-spatial-analysis-arcgis-pro/activities/activity-09-placename-trail-mapping.md
+              - modules/04-spatial-analysis-arcgis-pro/activities/activity-10-sar-trail-marking-grant.md
+          - Reference:
+              - modules/04-spatial-analysis-arcgis-pro/resources/spatial-tools-guide.md
+              - modules/04-spatial-analysis-arcgis-pro/resources/epsg-codes-alaska.md
+              - modules/04-spatial-analysis-arcgis-pro/instructor-notes.md
+      - 5 · Cartography:
+          - modules/05-cartography/README.md
+          - Lessons:
+              - modules/05-cartography/lessons/lesson1_web_maps_intro.md
+              - modules/05-cartography/lessons/lesson2_vector_data.md
+              - modules/05-cartography/lessons/lesson4_creating_layers.md
+              - modules/05-cartography/lessons/lesson8_exporting_maps.md
+              - modules/05-cartography/lessons/lesson9_arcgis_pro_static_maps.md
+          - Activities:
+              - modules/05-cartography/activities/activity-03-typhoon-merbok-map.md
+              - modules/05-cartography/activities/activity-04-relocation-site-map.md
+              - modules/05-cartography/activities/activity-05-faa-development-approval-map.md
+              - modules/05-cartography/activities/activity-06-sar-grant-map.md
+          - Reference:
+              - modules/05-cartography/resources/mapping-assets/QUICK_START.md
+              - modules/05-cartography/resources/mapping-assets/README.md
+              - modules/05-cartography/resources/example-maps/README.md
+              - modules/05-cartography/videos/video-index.md
+      - 7 · Remote Sensing & Drones:
+          - modules/07-remote-sensing-satellite-and-drones/README.md
+          - Lessons:
+              - modules/07-remote-sensing-satellite-and-drones/lessons/01-introduction.md
+              - modules/07-remote-sensing-satellite-and-drones/lessons/lesson1_skydio_x10_intro.md
+              - modules/07-remote-sensing-satellite-and-drones/lessons/lesson2_preflight_safety.md
+              - modules/07-remote-sensing-satellite-and-drones/lessons/lesson3_hand_launch_catch.md
+              - modules/07-remote-sensing-satellite-and-drones/lessons/lesson9_mapping_missions.md
+              - modules/07-remote-sensing-satellite-and-drones/lessons/lesson10_data_upload.md
+              - modules/07-remote-sensing-satellite-and-drones/lessons/lesson11_orthomosaic_processing.md
+              - modules/07-remote-sensing-satellite-and-drones/lessons/lesson12_raster_data_types.md
+              - modules/07-remote-sensing-satellite-and-drones/lessons/lesson13_3d_mapping_structure_from_motion.md
+          - Activities:
+              - modules/07-remote-sensing-satellite-and-drones/activities/activity-06-first-orthomosaic.md
+              - modules/07-remote-sensing-satellite-and-drones/activities/activity-07-3d-scanning-mission.md
+              - modules/07-remote-sensing-satellite-and-drones/activities/activity-08-landsat-water-mask.md
+          - Reference:
+              - modules/07-remote-sensing-satellite-and-drones/videos/video-index.md
+  - Tools & Scripts:
+      - scripts/README.md
+      - River analysis:
+          - scripts/RIVER_ANALYSIS_README.md
+          - scripts/REGION_GROUP_README.md
+          - scripts/river_segmentation.md
+      - Setup guides:
+          - scripts/INSTALL_ARCGIS_PRO.md
+          - scripts/GPU_ACCELERATION_GUIDE.md
+  - Project:
+      - CONTRIBUTING.md
+      - CODE_OF_CONDUCT.md

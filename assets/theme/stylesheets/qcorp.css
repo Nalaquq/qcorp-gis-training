@@ -1,0 +1,390 @@
+/* ==========================================================================
+   Q-Corp GIS Training — site theme
+   Palette is drawn from the project's own maps: deep river teal, tundra
+   green, and the copper/salmon used for trail lines and salmon data.
+   ========================================================================== */
+
+:root {
+  --md-primary-fg-color:        #0f5a6e;
+  --md-primary-fg-color--light: #2d7d92;
+  --md-primary-fg-color--dark:  #093f4f;
+  --md-primary-bg-color:        #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.72);
+
+  --md-accent-fg-color:         #bd5130;
+  --md-accent-fg-color--transparent: rgba(189, 81, 48, 0.1);
+
+  --qc-teal:    #0f5a6e;
+  --qc-copper:  #bd5130;
+  --qc-tundra:  #4f6f3a;
+  --qc-ice:     #e8f1f3;
+  --qc-surface: #ffffff;
+  --qc-border:  rgba(15, 90, 110, 0.16);
+  --qc-muted:   rgba(0, 0, 0, 0.6);
+
+  --md-typeset-a-color: #0f5a6e;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color:        #0c3d4a;
+  --md-primary-fg-color--light: #2d7d92;
+  --md-primary-fg-color--dark:  #082b34;
+  --md-accent-fg-color:         #e5825c;
+  --md-accent-fg-color--transparent: rgba(229, 130, 92, 0.12);
+
+  --md-default-bg-color:        #10181c;
+  --md-hue: 200;
+
+  --qc-ice:     #16242a;
+  --qc-surface: #16232a;
+  --qc-border:  rgba(146, 200, 214, 0.18);
+  --qc-muted:   rgba(255, 255, 255, 0.62);
+
+  --md-typeset-a-color: #7fc4d6;
+}
+
+/* --------------------------------------------------------------------------
+   Typography
+   -------------------------------------------------------------------------- */
+
+.md-typeset {
+  font-size: 0.78rem;
+  line-height: 1.7;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset h2 {
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  margin-top: 2.2em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid var(--qc-border);
+}
+
+.md-typeset h3 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.md-typeset table:not([class]) {
+  border: 1px solid var(--qc-border);
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 0.72rem;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--qc-ice);
+  font-weight: 650;
+}
+
+/* Images inside lesson pages shouldn't run edge to edge with no framing. */
+.md-typeset img:not(.qc-bare) {
+  border-radius: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   Header / navigation
+   -------------------------------------------------------------------------- */
+
+.md-header {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
+}
+
+.md-header__title {
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.md-tabs {
+  background: var(--md-primary-fg-color--dark);
+}
+
+.md-nav__title {
+  font-weight: 650;
+}
+
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  font-weight: 650;
+  color: var(--md-default-fg-color);
+}
+
+/* --------------------------------------------------------------------------
+   Home page — hero
+   -------------------------------------------------------------------------- */
+
+.qc-hero {
+  position: relative;
+  margin: 0 0 2.5rem;
+  padding: 4rem 2.4rem 3.4rem;
+  border-radius: 14px;
+  overflow: hidden;
+  color: #fff;
+  background:
+    linear-gradient(
+      100deg,
+      rgba(8, 43, 52, 0.94) 0%,
+      rgba(15, 90, 110, 0.84) 45%,
+      rgba(15, 90, 110, 0.55) 100%
+    ),
+    url("../hero.jpg") center/cover no-repeat;
+}
+
+.qc-hero__eyebrow {
+  display: inline-block;
+  margin: 0 0 0.9rem;
+  padding: 0.22rem 0.62rem;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.md-typeset .qc-hero h1 {
+  margin: 0 0 0.6rem;
+  color: #fff;
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.qc-hero__lede {
+  max-width: 34rem;
+  margin: 0 0 1.6rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.md-typeset .qc-hero .md-button {
+  margin: 0 0.5rem 0.5rem 0;
+  border-color: rgba(255, 255, 255, 0.7);
+  color: #fff;
+}
+
+.md-typeset .qc-hero .md-button--primary {
+  background: #fff;
+  border-color: #fff;
+  color: var(--qc-teal);
+}
+
+.md-typeset .qc-hero .md-button:hover {
+  background: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+  color: #fff;
+}
+
+/* Facts strip under the hero */
+
+.qc-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 1rem;
+  margin: 0 0 3rem;
+  padding: 1.3rem 1.5rem;
+  border: 1px solid var(--qc-border);
+  border-radius: 12px;
+  background: var(--qc-ice);
+}
+
+.qc-fact__value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--md-primary-fg-color);
+}
+
+[data-md-color-scheme="slate"] .qc-fact__value {
+  color: #7fc4d6;
+}
+
+.qc-fact__label {
+  margin-top: 0.2rem;
+  font-size: 0.66rem;
+  line-height: 1.4;
+  color: var(--qc-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Cards (Material's `grid cards`, dressed for this project)
+   -------------------------------------------------------------------------- */
+
+.md-typeset .grid.cards > ul > li {
+  border: 1px solid var(--qc-border);
+  border-radius: 12px;
+  background: var(--qc-surface);
+  padding: 1.1rem 1.2rem 1rem;
+  transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+  border-color: var(--md-primary-fg-color--light);
+  box-shadow: 0 8px 24px rgba(9, 63, 79, 0.12);
+}
+
+.md-typeset .qc-modules > ul {
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.md-typeset .qc-modules > ul > li > p {
+  margin: 0 0 0.55rem;
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: var(--qc-muted);
+}
+
+.md-typeset .qc-modules > ul > li > p:last-child {
+  margin-bottom: 0;
+}
+
+.qc-num {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset a.qc-card-title {
+  display: inline-block;
+  margin-bottom: 0.1rem;
+  font-size: 0.88rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset a.qc-card-title:hover {
+  color: var(--md-accent-fg-color);
+}
+
+.qc-card-title--muted {
+  display: inline-block;
+  margin-bottom: 0.1rem;
+  font-size: 0.88rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  color: var(--md-default-fg-color);
+}
+
+.qc-meta {
+  font-size: 0.64rem;
+  color: var(--qc-muted);
+}
+
+/* Status pills */
+
+.qc-tag {
+  display: inline-block;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.qc-tag--ready {
+  background: rgba(79, 111, 58, 0.14);
+  color: #3d5a2b;
+}
+
+.qc-tag--draft {
+  background: rgba(189, 81, 48, 0.12);
+  color: #a3441f;
+}
+
+.qc-tag--planned {
+  background: rgba(15, 90, 110, 0.1);
+  color: #0f5a6e;
+}
+
+[data-md-color-scheme="slate"] .qc-tag--ready   { background: rgba(140, 190, 106, 0.18); color: #a9d184; }
+[data-md-color-scheme="slate"] .qc-tag--draft   { background: rgba(229, 130, 92, 0.18);  color: #eda183; }
+[data-md-color-scheme="slate"] .qc-tag--planned { background: rgba(127, 196, 214, 0.16); color: #9ed3e1; }
+
+/* Modules that aren't written yet get a quieter, dashed card */
+.md-typeset .qc-modules > ul > li:has(.qc-tag--planned) {
+  background: transparent;
+  border-style: dashed;
+}
+
+.md-typeset .qc-modules > ul > li:has(.qc-tag--planned):hover {
+  transform: none;
+  box-shadow: none;
+  border-color: var(--qc-border);
+}
+
+/* --------------------------------------------------------------------------
+   Partners strip
+   -------------------------------------------------------------------------- */
+
+.qc-partners {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.qc-partner {
+  padding: 1rem 1.1rem;
+  border-left: 3px solid var(--md-primary-fg-color--light);
+  background: var(--qc-ice);
+  border-radius: 0 10px 10px 0;
+}
+
+.qc-partner strong {
+  display: block;
+  font-size: 0.76rem;
+}
+
+.qc-partner span {
+  font-size: 0.68rem;
+  color: var(--qc-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+
+.md-footer-meta {
+  background: var(--md-primary-fg-color--dark);
+}
+
+/* --------------------------------------------------------------------------
+   Small screens
+   -------------------------------------------------------------------------- */
+
+@media screen and (max-width: 44.98em) {
+  .qc-hero {
+    padding: 2.6rem 1.4rem 2.2rem;
+    border-radius: 10px;
+  }
+
+  .md-typeset .qc-hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .qc-hero__lede {
+    font-size: 0.8rem;
+  }
+
+  .qc-facts {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.1rem 0.8rem;
+    padding: 1.1rem 1.2rem;
+  }
+
+  .qc-fact__value {
+    font-size: 1.3rem;
+  }
+}
