@@ -263,6 +263,8 @@ Garmin Basecamp is free desktop software for managing GPS data. It serves as the
 
 ## Workflow 2: ArcGIS → Garmin
 
+> 📘 **Loading placenames?** Use the illustrated, step-by-step **[Lesson 4B: Loading Placenames onto a Garmin Handheld](./04b-placenames-to-garmin.md)** (ArcGIS Pro → KML → BaseCamp → Garmin). It's the standard Nalaquq method and has screenshots for every step plus a [video walkthrough](https://youtu.be/0yBIUm6zAPk). The GPX steps below are an alternative and work well for trails and tracks.
+
 ### Step 1: Prepare Data in ArcGIS Pro
 
 **Ensure data is ready:**
@@ -292,9 +294,12 @@ Garmin Basecamp is free desktop software for managing GPS data. It serves as the
 ### Step 3: Import to Garmin via Basecamp
 
 1. Open Garmin Basecamp
-2. File → Import
-3. Select your GPX file
-4. Data appears in Library
+2. Select (or create) a list under **My Collection**
+3. File → Import into '*list name*'
+4. Select your GPX (or KML) file
+5. Data appears in the list
+
+![BaseCamp File menu with Import into 'place_names_workflow' highlighted](../../../assets/images/garmin-placenames/basecamp-05-file-import.png)
 
 **Organize in Basecamp:**
 - Create List for project
@@ -303,11 +308,19 @@ Garmin Basecamp is free desktop software for managing GPS data. It serves as the
 
 ### Step 4: Transfer to Garmin Device
 
-1. Connect Garmin device
+1. Connect Garmin device (dismiss the "items cannot be transferred" pop-up if it appears; the transfer still works)
 2. Select data to transfer
-3. Drag to device in Devices panel
-4. Or: Device → Send to Device
-5. Verify data appears on device
+3. Device → Send to Device:
+   - **Send 'Places' to Device...** sends everything in the list (placenames)
+   - **Send Selection to Device...** sends only the selected items (trails/tracks)
+   - Or drag items onto the device in the Devices panel
+4. Choose the memory location (Internal Storage or Memory Card) and click OK
+5. Right-click **Internal Storage → Eject** before unplugging
+6. Verify data appears on device
+
+![Send to Device submenu in BaseCamp with Send 'Places' to Device highlighted](../../../assets/images/garmin-placenames/basecamp-10-send-places.png)
+
+See [Lesson 4B, Part 6](./04b-placenames-to-garmin.md#part-6-send-the-placenames-to-the-garmin-device) for every screen in this step.
 
 ---
 
@@ -338,9 +351,10 @@ https://services6.arcgis.com/HDgSl3KvKJMed1UY/arcgis/rest/services/Quinhagak_Yuu
 2. Download .zip file
 3. Extract and add to ArcGIS Pro
 
-### Step 3: Convert to GPX
+### Step 3: Convert to KML or GPX
 
-Use **Features to GPX** tool as described above
+- **Placenames (points):** Trim fields with **Export Features**, then use **Layer to KML**. See [Lesson 4B, Parts 2–3](./04b-placenames-to-garmin.md#part-2-remove-extra-fields-from-the-shapefile).
+- **Trails (lines):** Use the **Features to GPX** tool as described above.
 
 ### Step 4: Edit in Basecamp (Optional)
 
@@ -358,7 +372,7 @@ Use **Features to GPX** tool as described above
 
 ### Step 5: Load to Garmin
 
-Transfer via Basecamp as described above
+Transfer via Basecamp as described above, or follow [Lesson 4B, Parts 5–6](./04b-placenames-to-garmin.md#part-5-import-the-kml-file-into-basecamp).
 
 ---
 
@@ -600,7 +614,11 @@ Trails documented on Garmin devices can support applications to programs like th
 - [Garmin Support Center](https://support.garmin.com/)
 - [GPSMAP 67i Manual](https://www8.garmin.com/manuals/webhelp/GPSMAP67i/EN-US/)
 
+### Videos
+- [Place Names Workflow 1.0](https://youtu.be/0yBIUm6zAPk) (6 min): ArcGIS Pro → KML → BaseCamp → Garmin. Chapter links are in [Lesson 4B](./04b-placenames-to-garmin.md#-video-walkthrough).
+
 ### Related Lessons
+- [Lesson 4B: Loading Placenames onto a Garmin Handheld](./04b-placenames-to-garmin.md)
 - [Lesson 3: DGNSS Field Collection](./03-dgnss-field-collection.md)
 - [Terminology Guide](./terminology.md)
 
@@ -609,6 +627,7 @@ Trails documented on Garmin devices can support applications to programs like th
 ## Next Steps
 
 **Continue to:**
+- [Lesson 4B: Loading Placenames onto a Garmin Handheld](./04b-placenames-to-garmin.md)
 - [Activity 5: Garmin Data Transfer Workshop](../activities/activity-05-garmin-data-transfer.md)
 - [Lesson 5: Data Synchronization](./05-data-sync.md)
 
