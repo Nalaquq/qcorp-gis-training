@@ -43,7 +43,7 @@ By the end of this activity, you will be able to:
 - ArcGIS Online account
 
 ### Reference Guide and Video
-- 📘 [Lesson 4B: Loading Placenames onto a Garmin Handheld](../lessons/04b-placenames-to-garmin.md): step-by-step screenshots for every ArcGIS Pro and BaseCamp screen used in Parts 4–6
+- 📘 [Lesson 4B: Loading Placenames, Trails, and Other Data onto a Garmin Handheld](../lessons/04b-placenames-to-garmin.md): step-by-step screenshots for every ArcGIS Pro and BaseCamp screen used in Parts 4–6
 - 🎥 [Place Names Workflow 1.0 (YouTube, 6 min)](https://youtu.be/0yBIUm6zAPk): watch before the workshop
 
 ### Data Resources

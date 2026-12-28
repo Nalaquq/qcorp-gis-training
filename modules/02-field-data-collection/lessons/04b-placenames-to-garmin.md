@@ -1,4 +1,4 @@
-# Lesson 4B: Loading Placenames onto a Garmin Handheld (ArcGIS Pro → KML → BaseCamp → Garmin)
+# Lesson 4B: Loading Placenames, Trails, and Other Data onto a Garmin Handheld
 
 **Module:** 02 - Field Data Collection
 **Duration:** 45 minutes (full workflow) / 20 minutes (BaseCamp-only workflow)
@@ -9,14 +9,35 @@
 
 ---
 
-## Overview
+## One Workflow for Any Garmin Data
 
-This is the standard Nalaquq workflow for getting the Quinhagak placenames (or any point layer) onto a Garmin handheld GPS. It has two halves:
+**Use this lesson whenever you need to put geographic data onto a Garmin handheld.** The steps are the same whatever the data is:
 
-1. **ArcGIS Pro:** Trim the placenames shapefile down to the fields the Garmin needs, then export it as a **KML** file.
-2. **Garmin BaseCamp:** Import the KML into a BaseCamp list, then send those places to the Garmin device.
+| Data | Examples |
+|------|----------|
+| **Placenames** | Quinhagak Yuuyaraq placenames, fish camps, cabins, landmarks |
+| **Trails and routes** | SAR winter snowmachine trails, river travel routes, trail-marking lines |
+| **Other points and lines** | Dangerous crossings, survey sites, hazards, boundaries, research sites |
 
-You can use the same steps for **trails and routes**. See [Sending Trails and Routes](#sending-trails-and-routes) at the end.
+It also works with all three common Garmin-friendly file formats:
+
+| Format | What it is | Where it usually comes from |
+|--------|------------|-----------------------------|
+| **KML** (`.kml`) | Keyhole Markup Language: a plain-text file of points, lines, and shapes | ArcGIS Pro *Layer to KML*, Google Earth, emailed from Nalaquq |
+| **KMZ** (`.kmz`) | A zipped KML, sometimes with symbols or images inside | ArcGIS Pro *Layer to KML* (default), Google Earth, ArcGIS Online |
+| **GPX** (`.gpx`) | GPS Exchange Format: Garmin's native waypoint, track, and route file | ArcGIS Pro *Features to GPX*, another Garmin, CalTopo, Gaia GPS |
+
+**If you already have a KML, KMZ, or GPX file**, skip ArcGIS Pro and go straight to [Part 4](#part-4-install-garmin-basecamp). BaseCamp imports all three formats the same way.
+
+**If your data is in ArcGIS** (a shapefile, a geodatabase, or an ArcGIS Online layer), Parts 1 – 3 show how to turn it into a file BaseCamp can read.
+
+### How the workflow fits together
+
+1. **ArcGIS Pro** (optional): Trim the layer to the fields the Garmin needs, then export it as **KML/KMZ** (*Layer to KML*) or **GPX** (*Features to GPX*).
+2. **Garmin BaseCamp:** Import the file into a BaseCamp list.
+3. **Garmin device:** Send the list (or selected items) from BaseCamp to the Garmin.
+
+The screenshots and video use the Quinhagak placenames as the example. For trails, routes, and other lines, the steps are the same, plus a few extra notes in [Sending Trails and Routes](#sending-trails-and-routes).
 
 ### Which path should I follow?
 
@@ -24,16 +45,22 @@ You can use the same steps for **trails and routes**. See [Sending Trails and Ro
 |------------|-------------|--------|
 | Nalaquq staff or a trainee updating the master placename list | The placenames **shapefile** and ArcGIS Pro | **Parts 1 – 6** (full workflow) |
 | A community member or partner outside Quinhagak | A **.kml file** emailed from Nalaquq | **Parts 4 – 6** only (no ArcGIS needed) |
+| Anyone with trails, routes, or other data | A **.kml, .kmz, or .gpx** file from any source | **Parts 4 – 6**, then [Sending Trails and Routes](#sending-trails-and-routes) for lines |
+| Anyone with trails, routes, or other data | A layer in **ArcGIS Pro or ArcGIS Online** | **Parts 1 – 6** (use your layer in place of placenames) |
 
 > **Need the KML?** If you are outside Quinhagak and don't have the placenames file yet, email Nalaquq and ask for the current placenames `.kml` file.
 
 ---
 
-## 🎥 Video Walkthrough
+## Video Walkthrough
 
-**[Place Names Workflow 1.0 (YouTube, 6 min)](https://youtu.be/0yBIUm6zAPk)**
+<div class="qc-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/0yBIUm6zAPk" title="Place Names Workflow 1.0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
-The video is a silent screen recording with on-screen captions. It walks through the whole workflow, from opening ArcGIS Pro to ejecting the Garmin. Use the chapter links to jump to the step you need:
+*Video not showing? [Watch Place Names Workflow 1.0 on YouTube](https://youtu.be/0yBIUm6zAPk) (6 min).*
+
+The video is a silent screen recording with on-screen captions. It walks through the whole workflow with placenames, from opening ArcGIS Pro to ejecting the Garmin. Use the chapter links to jump to the step you need:
 
 | Time | Step | Lesson Part |
 |------|------|-------------|
@@ -61,7 +88,7 @@ The video is a silent screen recording with on-screen captions. It walks through
 
 - **ArcGIS Pro** (Parts 1 – 3 only)
 - **Garmin BaseCamp** (free). See [Part 4](#part-4-install-garmin-basecamp)
-- The **placenames shapefile** (full workflow) **or** the **placenames .kml file** from Nalaquq (BaseCamp-only workflow)
+- Your data: a **shapefile or ArcGIS layer** (full workflow) **or** a **.kml, .kmz, or .gpx file** (BaseCamp-only workflow)
 - A Garmin handheld GPS and its USB cable (the screenshots show a Garmin Montana 700i; the GPSMAP 67i works the same way)
 
 ---
@@ -192,7 +219,7 @@ When the tool finishes, close ArcGIS Pro. Your `.kml` file is ready for BaseCamp
 
 ---
 
-## Part 5: Import the KML File into BaseCamp
+## Part 5: Import the KML, KMZ, or GPX File into BaseCamp
 
 **Step 1:** Open BaseCamp.
 
@@ -204,11 +231,11 @@ When the tool finishes, close ArcGIS Pro. Your `.kml` file is ready for BaseCamp
 
 ![BaseCamp File menu with Import into 'place_names_workflow' highlighted](../../../assets/images/garmin-placenames/basecamp-05-file-import.png)
 
-**Step 4:** In the Import File window, go to the `.kml` file and click **Open**. This is the file you saved in Part 3, or the file Nalaquq emailed you.
+**Step 4:** In the Import File window, go to your `.kml`, `.kmz`, or `.gpx` file and click **Open**. This is the file you saved in Part 3, or the file someone sent you. If you can't see your file, check that the file-type drop-down at the bottom of the window is set to *All Supported Formats*.
 
 ![Import File window with place_names_workflow.kml selected and the Open button highlighted](../../../assets/images/garmin-placenames/basecamp-06-select-kml.png)
 
-The new placenames should now appear on the BaseCamp map and in the list at the bottom of the Library pane.
+The new data should now appear on the BaseCamp map and in the list at the bottom of the Library pane. Points come in as waypoints, and lines usually come in as tracks.
 
 ---
 
@@ -257,7 +284,7 @@ The placenames should now appear under the memory location you chose, in the dev
 
 You can move trails, travel routes, and SAR tracks with the same ArcGIS Pro → BaseCamp → Garmin pipeline:
 
-1. **Export the line layer.** Use **Layer to KML** as in Part 3, or use **Features to GPX** (see [Lesson 4, Workflow 2](./04-handheld-garmin-collection.md#workflow-2-arcgis--garmin)). GPX is Garmin's native format and often imports lines more cleanly.
+1. **Export the line layer.** Use **Layer to KML** as in Part 3, or use **Features to GPX** (see *Workflow 2: ArcGIS → Garmin* in [Lesson 4](./04-handheld-garmin-collection.md)). GPX is Garmin's native format and often imports lines more cleanly.
 2. **Import into BaseCamp** as in Part 5. Put trails in their own list (for example `Winter Trails 2025`) so they stay separate from placenames. Lines usually come in as **tracks**.
 3. **Select the trails** in the list, then choose **Device → Send to Device → Send Selection to Device...** Use **Send Selection**, not *Send 'Places'*. That way only the selected items are sent.
 4. **Pick the memory location, click OK, and eject**, as in Part 6.
@@ -271,7 +298,7 @@ You can move trails, travel routes, and SAR tracks with the same ArcGIS Pro → 
 |---------|-----|
 | An error pops up when the Garmin connects | Click OK. This is a known BaseCamp message and the transfer still works. |
 | Device doesn't appear under Devices | Try a different USB port or cable, restart BaseCamp, and make sure the Garmin is turned on |
-| KML imports but no points show | Check that you exported the `ExportFeatures` layer, and that you saved the file as **KML**, not KMZ |
+| File imports but nothing shows | Check that you exported the `ExportFeatures` layer. If a KMZ won't import, re-run Layer to KML and save as **KML**, or export with **Features to GPX** instead |
 | Too many fields or long descriptions on the device | Redo Part 2 and keep only Name, OfficialDe, and Notes |
 | Placenames are missing on the device | Check that you sent them to the memory location you're looking at (Internal Storage vs. Memory Card) |
 | Duplicate placenames on the device | Older copies are already on the device. Delete the old list from the device in BaseCamp before you send again. |
@@ -288,7 +315,7 @@ You can move trails, travel routes, and SAR tracks with the same ArcGIS Pro → 
 
 **BaseCamp and device:**
 - [ ] Installed Garmin BaseCamp
-- [ ] Imported a KML into a My Collection list
+- [ ] Imported a KML, KMZ, or GPX file into a My Collection list
 - [ ] Sent placenames to a Garmin with *Send 'Places' to Device*
 - [ ] Ejected the device safely
 - [ ] Found the placenames on the Garmin's Waypoint Manager

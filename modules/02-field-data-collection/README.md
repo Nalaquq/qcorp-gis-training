@@ -115,11 +115,12 @@ By the end of this module, you will be able to:
    - Installing BirdsEye satellite imagery
    - When to use handheld GPS vs DGNSS
 
-4b. [**🆕 Loading Placenames onto a Garmin Handheld**](./lessons/04b-placenames-to-garmin.md)
+4b. [**🆕 Loading Placenames, Trails, and Other Data onto a Garmin Handheld**](./lessons/04b-placenames-to-garmin.md)
    - **Illustrated step-by-step guide with a [video walkthrough](https://youtu.be/0yBIUm6zAPk)**
    - ArcGIS Pro: trim fields with Export Features, export with Layer to KML
    - Install BaseCamp, import the KML, and send placenames to the Garmin
-   - BaseCamp-only path for partners outside Quinhagak who receive a KML from Nalaquq
+   - **One workflow for placenames, trails, routes, and other points and lines in KML, KMZ, or GPX format**
+   - BaseCamp-only path for anyone who already has a KML, KMZ, or GPX file
    - Sending trails and routes the same way
 
 5. **Field Data Collection Techniques** *(In Development - Don't start yet)*
@@ -158,7 +159,7 @@ By the end of this module, you will be able to:
 - [**OPUS Workflow**](https://docs.emlid.com/reachrs3/base-setup/determining-base-position/online-post-processing-services/opus-workflow/)
 
 #### 🆕 Garmin Handheld GPS
-- **[Place Names Workflow 1.0](https://youtu.be/0yBIUm6zAPk) (6 min)**: ArcGIS Pro → KML → BaseCamp → Garmin ([chapter links](./lessons/04b-placenames-to-garmin.md#-video-walkthrough))
+- **[Place Names Workflow 1.0](https://youtu.be/0yBIUm6zAPk) (6 min)**: ArcGIS Pro → KML → BaseCamp → Garmin ([chapter links](./lessons/04b-placenames-to-garmin.md#video-walkthrough))
 
 #### Integration & Advanced
 - [**Survey123 + RS3 Integration**](https://docs.emlid.com/reachrs3/integration/arcgis-survey123/)

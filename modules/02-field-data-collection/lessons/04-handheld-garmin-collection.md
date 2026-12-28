@@ -263,7 +263,7 @@ Garmin Basecamp is free desktop software for managing GPS data. It serves as the
 
 ## Workflow 2: ArcGIS → Garmin
 
-> 📘 **Loading placenames?** Use the illustrated, step-by-step **[Lesson 4B: Loading Placenames onto a Garmin Handheld](./04b-placenames-to-garmin.md)** (ArcGIS Pro → KML → BaseCamp → Garmin). It's the standard Nalaquq method and has screenshots for every step plus a [video walkthrough](https://youtu.be/0yBIUm6zAPk). The GPX steps below are an alternative and work well for trails and tracks.
+> 📘 **Loading placenames, trails, or any KML/KMZ/GPX file?** Use the illustrated, step-by-step **[Lesson 4B: Loading Placenames, Trails, and Other Data onto a Garmin Handheld](./04b-placenames-to-garmin.md)** (ArcGIS Pro → KML → BaseCamp → Garmin). It's the standard Nalaquq method and has screenshots for every step plus a [video walkthrough](https://youtu.be/0yBIUm6zAPk). The GPX steps below are an alternative and work well for trails and tracks.
 
 ### Step 1: Prepare Data in ArcGIS Pro
 
@@ -372,7 +372,7 @@ https://services6.arcgis.com/HDgSl3KvKJMed1UY/arcgis/rest/services/Quinhagak_Yuu
 
 ### Step 5: Load to Garmin
 
-Transfer via Basecamp as described above, or follow [Lesson 4B, Parts 5–6](./04b-placenames-to-garmin.md#part-5-import-the-kml-file-into-basecamp).
+Transfer via Basecamp as described above, or follow [Lesson 4B, Parts 5–6](./04b-placenames-to-garmin.md#part-5-import-the-kml-kmz-or-gpx-file-into-basecamp).
 
 ---
 
@@ -615,10 +615,10 @@ Trails documented on Garmin devices can support applications to programs like th
 - [GPSMAP 67i Manual](https://www8.garmin.com/manuals/webhelp/GPSMAP67i/EN-US/)
 
 ### Videos
-- [Place Names Workflow 1.0](https://youtu.be/0yBIUm6zAPk) (6 min): ArcGIS Pro → KML → BaseCamp → Garmin. Chapter links are in [Lesson 4B](./04b-placenames-to-garmin.md#-video-walkthrough).
+- [Place Names Workflow 1.0](https://youtu.be/0yBIUm6zAPk) (6 min): ArcGIS Pro → KML → BaseCamp → Garmin. Chapter links are in [Lesson 4B](./04b-placenames-to-garmin.md#video-walkthrough).
 
 ### Related Lessons
-- [Lesson 4B: Loading Placenames onto a Garmin Handheld](./04b-placenames-to-garmin.md)
+- [Lesson 4B: Loading Placenames, Trails, and Other Data onto a Garmin Handheld](./04b-placenames-to-garmin.md)
 - [Lesson 3: DGNSS Field Collection](./03-dgnss-field-collection.md)
 - [Terminology Guide](./terminology.md)
 
@@ -627,7 +627,7 @@ Trails documented on Garmin devices can support applications to programs like th
 ## Next Steps
 
 **Continue to:**
-- [Lesson 4B: Loading Placenames onto a Garmin Handheld](./04b-placenames-to-garmin.md)
+- [Lesson 4B: Loading Placenames, Trails, and Other Data onto a Garmin Handheld](./04b-placenames-to-garmin.md)
 - [Activity 5: Garmin Data Transfer Workshop](../activities/activity-05-garmin-data-transfer.md)
 - [Lesson 5: Data Synchronization](./05-data-sync.md)
 
