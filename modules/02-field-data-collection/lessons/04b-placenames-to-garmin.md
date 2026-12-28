@@ -55,10 +55,10 @@ The screenshots and video use the Quinhagak placenames as the example. For trail
 ## Video Walkthrough
 
 <div class="qc-video">
-  <iframe src="https://www.youtube-nocookie.com/embed/0yBIUm6zAPk" title="Place Names Workflow 1.0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/0yBIUm6zAPk" title="Transferring Placenames to Garmin" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-*Video not showing? [Watch Place Names Workflow 1.0 on YouTube](https://youtu.be/0yBIUm6zAPk) (6 min).*
+*Video not showing? [Watch Transferring Placenames to Garmin on YouTube](https://youtu.be/0yBIUm6zAPk) (6 min).*
 
 The video is a silent screen recording with on-screen captions. It walks through the whole workflow with placenames, from opening ArcGIS Pro to ejecting the Garmin. Use the chapter links to jump to the step you need:
 

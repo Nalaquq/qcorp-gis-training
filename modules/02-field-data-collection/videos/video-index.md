@@ -108,7 +108,7 @@
 
 ### Placenames to Garmin
 
-- [**Place Names Workflow 1.0**](https://youtu.be/0yBIUm6zAPk) - 6 min
+- [**Transferring Placenames to Garmin**](https://youtu.be/0yBIUm6zAPk) - 6 min
   - **Watch before the Garmin Data Transfer Workshop**
   - Silent screen recording with on-screen captions
   - ArcGIS Pro → Export Features → Layer to KML → BaseCamp → Garmin
@@ -218,7 +218,7 @@
 → How to Use Emlid Flow App
 
 **"I need to put placenames or trails on a Garmin"**
-→ **Place Names Workflow 1.0** (6 min)
+→ **Transferring Placenames to Garmin** (6 min)
 → Then: [Lesson 4B](../lessons/04b-placenames-to-garmin.md) step-by-step screenshots
 
 **"I need to understand GPS accuracy"**
@@ -263,7 +263,7 @@
 - [ ] GPS 101: How GPS Works (optional)
 
 ### Garmin Data Transfer Workshop
-- [ ] **Place Names Workflow 1.0** (6 min) - REQUIRED
+- [ ] **Transferring Placenames to Garmin** (6 min) - REQUIRED
 
 ### Day 3: Advanced Integration
 - [ ] Survey123 Integration (RS3)

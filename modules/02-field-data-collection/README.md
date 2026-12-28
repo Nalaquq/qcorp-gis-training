@@ -159,7 +159,7 @@ By the end of this module, you will be able to:
 - [**OPUS Workflow**](https://docs.emlid.com/reachrs3/base-setup/determining-base-position/online-post-processing-services/opus-workflow/)
 
 #### 🆕 Garmin Handheld GPS
-- **[Place Names Workflow 1.0](https://youtu.be/0yBIUm6zAPk) (6 min)**: ArcGIS Pro → KML → BaseCamp → Garmin ([chapter links](./lessons/04b-placenames-to-garmin.md#video-walkthrough))
+- **[Transferring Placenames to Garmin](https://youtu.be/0yBIUm6zAPk) (6 min)**: ArcGIS Pro → KML → BaseCamp → Garmin ([chapter links](./lessons/04b-placenames-to-garmin.md#video-walkthrough))
 
 #### Integration & Advanced
 - [**Survey123 + RS3 Integration**](https://docs.emlid.com/reachrs3/integration/arcgis-survey123/)

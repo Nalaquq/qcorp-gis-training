@@ -615,7 +615,7 @@ Trails documented on Garmin devices can support applications to programs like th
 - [GPSMAP 67i Manual](https://www8.garmin.com/manuals/webhelp/GPSMAP67i/EN-US/)
 
 ### Videos
-- [Place Names Workflow 1.0](https://youtu.be/0yBIUm6zAPk) (6 min): ArcGIS Pro → KML → BaseCamp → Garmin. Chapter links are in [Lesson 4B](./04b-placenames-to-garmin.md#video-walkthrough).
+- [Transferring Placenames to Garmin](https://youtu.be/0yBIUm6zAPk) (6 min): ArcGIS Pro → KML → BaseCamp → Garmin. Chapter links are in [Lesson 4B](./04b-placenames-to-garmin.md#video-walkthrough).
 
 ### Related Lessons
 - [Lesson 4B: Loading Placenames, Trails, and Other Data onto a Garmin Handheld](./04b-placenames-to-garmin.md)
