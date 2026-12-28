@@ -42,6 +42,10 @@ By the end of this activity, you will be able to:
 - ArcGIS Pro (with valid license)
 - ArcGIS Online account
 
+### Reference Guide and Video
+- 📘 [Lesson 4B: Loading Placenames onto a Garmin Handheld](../lessons/04b-placenames-to-garmin.md): step-by-step screenshots for every ArcGIS Pro and BaseCamp screen used in Parts 4–6
+- 🎥 [Place Names Workflow 1.0 (YouTube, 6 min)](https://youtu.be/0yBIUm6zAPk): watch before the workshop
+
 ### Data Resources
 - Quinhagak Yuuyaraq Place Names Feature Layer:
   https://services6.arcgis.com/HDgSl3KvKJMed1UY/arcgis/rest/services/Quinhagak_Yuuyaraq_Place_Names/FeatureServer
@@ -72,16 +76,27 @@ The Quinhagak Yuuyaraq Place Names layer contains traditional Yup'ik placenames 
 ### Task 1.1: Install and Open Garmin Basecamp
 
 **If not already installed:**
-1. Download from: https://www.garmin.com/en-US/software/basecamp/
-2. Install following prompts
-3. Launch Garmin Basecamp
+1. Go to: https://www.garmin.com/en-US/software/basecamp/
+2. Scroll to **Download for Free** and click **DOWNLOAD NOW** for Windows or Mac
+3. Click the blue **Download** button on the Updates & Downloads page
+
+   ![BaseCamp Updates and Downloads page with the Download button circled](../../../assets/images/garmin-placenames/basecamp-03-download-button.png)
+
+4. Run the installer from your Downloads folder and follow the prompts
+5. Launch Garmin Basecamp
+
+*Full install screenshots: [Lesson 4B, Part 4](../lessons/04b-placenames-to-garmin.md#part-4-install-garmin-basecamp)*
 
 ### Task 1.2: Connect Garmin Device
 
 1. Connect Garmin 67i to computer via USB cable
 2. Turn on device (if not automatic)
-3. Wait for device to appear in Basecamp's Devices panel
-4. If device doesn't appear:
+3. If a pop-up says *"The following items cannot be transferred..."*, click **OK** to dismiss it. The transfer still works.
+4. Wait for device to appear in Basecamp's Devices panel
+
+   ![Garmin listed under Devices in BaseCamp with Internal Storage and Memory Card](../../../assets/images/garmin-placenames/basecamp-08-device-connected.png)
+
+5. If device doesn't appear:
    - Try different USB port
    - Restart Basecamp
    - Check USB cable
@@ -265,19 +280,25 @@ The Quinhagak Yuuyaraq Place Names layer contains traditional Yup'ik placenames 
 ### Task 4.3: Import to Basecamp
 
 1. Open Garmin Basecamp
-2. File → Import
-3. Select "SAR_Trails_Edited.gpx"
-4. Tracks appear in Library
-5. Repeat for waypoints
+2. Create a list under **My Collection** (File → New → List), named "SAR Winter Trails"
+3. With the list selected: File → Import into 'SAR Winter Trails'
+4. Select "SAR_Trails_Edited.gpx"
+5. Tracks appear in the list
+6. Repeat for waypoints
 
 ### Task 4.4: Transfer to Second Garmin Device
 
 1. Connect second Garmin device
 2. In Basecamp, select imported tracks
-3. Drag to device in Devices panel
-   - Or: Device → Send to Device
-4. Select waypoints and transfer
-5. Verify data appears on device
+3. Device → Send to Device → **Send Selection to Device...**
+   - Or: drag to device in Devices panel
+4. Choose the memory location (Internal Storage or Memory Card) → OK
+5. Select waypoints and transfer the same way
+6. Right-click **Internal Storage → Eject** before unplugging
+
+   ![Right-click menu on Internal Storage with Eject highlighted](../../../assets/images/garmin-placenames/basecamp-12-eject-device.png)
+
+7. Verify data appears on device
 
 **Check on Device:**
 1. Navigate to Tracks menu
@@ -336,9 +357,30 @@ The Quinhagak Yuuyaraq Place Names layer contains traditional Yup'ik placenames 
 
 ---
 
-## Part 6: Convert Placenames to GPX for Garmin (20 minutes)
+## Part 6: Convert Placenames for Garmin (20 minutes)
 
-### Task 6.1: Export as GPX
+There are two ways to get placenames into BaseCamp. **Method A (KML)** is the standard Nalaquq workflow, shown in the [video](https://youtu.be/0yBIUm6zAPk) and [Lesson 4B](../lessons/04b-placenames-to-garmin.md). **Method B (GPX)** uses the Features to GPX tool. Do Method A. Try Method B if you have time, and compare the results on the device.
+
+### Task 6.1 (Method A): Trim Fields and Export as KML
+
+**Trim fields:**
+1. Select the placenames layer in Contents → **Data** tab → **Export Features**
+2. Expand **Fields** and delete every output field except **Name**, **OfficialDe**, and **Notes**
+   (Field names may differ in the cloned AGOL layer. Keep the Yup'ik name, the official name/description, and notes.)
+
+   ![Export Features pane with only Name, OfficialDe, and Notes left under Output Fields](../../../assets/images/garmin-placenames/arcgis-12-export-fields-final.png)
+
+3. Click OK. A new `..._ExportFeatures` layer is added
+
+**Export to KML:**
+1. Command Search (Alt+Q) → **Layer to KML**
+2. Drag the new `_ExportFeatures` layer into **Input Layer**
+3. Output File: browse to your project folder, name it "Quinhagak_Placenames", and set the type to **KML**
+4. Click **Run**
+
+   ![Layer To KML pane with the Input Layer, Output File, and Run button highlighted](../../../assets/images/garmin-placenames/arcgis-19-run-layer-to-kml.png)
+
+### Task 6.1 (Method B): Export as GPX
 
 1. Analysis → Tools → Features to GPX
 2. **Parameters:**
@@ -351,8 +393,9 @@ The Quinhagak Yuuyaraq Place Names layer contains traditional Yup'ik placenames 
 ### Task 6.2: Edit in Basecamp (Optional)
 
 **Import to Basecamp:**
-1. File → Import → Select GPX file
-2. Waypoints appear in Library
+1. Create a new List: "Quinhagak Placenames" and select it
+2. File → Import into 'Quinhagak Placenames' → select the KML (Method A) or GPX (Method B) file
+3. Waypoints appear in the list
 
 **Edit Symbology:**
 1. Select all placename waypoints
@@ -361,15 +404,22 @@ The Quinhagak Yuuyaraq Place Names layer contains traditional Yup'ik placenames 
 4. Choose color to differentiate from trail waypoints
 
 **Organize:**
-1. Create new List: "Quinhagak Placenames"
-2. Move placename waypoints to this list
+1. Keep placenames in their own list, separate from SAR trail waypoints
 
 ### Task 6.3: Load to Garmin Device
 
 1. Connect Garmin device (either one)
-2. Select placename waypoints
-3. Transfer to device
-4. Verify on device
+2. Select the "Quinhagak Placenames" list
+3. Device → Send to Device → **Send 'Places' to Device...**
+
+   ![Send to Device submenu with Send 'Places' to Device highlighted](../../../assets/images/garmin-placenames/basecamp-10-send-places.png)
+
+4. Select the device and memory location → OK
+
+   ![Select Device window with the Garmin and its Memory Card listed](../../../assets/images/garmin-placenames/basecamp-11-select-device-memory.png)
+
+5. Eject the device (right-click Internal Storage → Eject)
+6. Verify on device: Waypoint Manager should list the Yup'ik placenames
 
 ---
 
@@ -428,10 +478,10 @@ The Quinhagak Yuuyaraq Place Names layer contains traditional Yup'ik placenames 
    - SAR_Waypoints feature class
    - Quinhagak_Placenames feature class (cloned)
 
-2. **✅ GPX Files**
+2. **✅ GPX / KML Files**
    - SAR_Trails_Edited.gpx
    - SAR_Waypoints_Edited.gpx
-   - Quinhagak_Placenames.gpx
+   - Quinhagak_Placenames.kml (Method A) and/or Quinhagak_Placenames.gpx (Method B)
 
 3. **✅ Loaded Garmin Devices**
    - Device 1: Trails, waypoints, placenames, satellite imagery
@@ -451,7 +501,9 @@ By completing this activity, demonstrate proficiency in:
 ### Garmin Basecamp
 - [ ] Connect Garmin device successfully
 - [ ] Export GPX files from device
-- [ ] Import GPX files from GIS
+- [ ] Import GPX/KML files from GIS into a My Collection list
+- [ ] Use *Send 'Places' to Device* and *Send Selection to Device*
+- [ ] Eject the device safely before unplugging
 - [ ] Edit waypoint symbology
 - [ ] Transfer data to device
 - [ ] Download BirdsEye imagery
@@ -462,11 +514,12 @@ By completing this activity, demonstrate proficiency in:
 - [ ] Edit feature geometry
 - [ ] Apply symbology
 - [ ] Export features to GPX format
+- [ ] Trim fields with Export Features and export to KML with Layer to KML
 - [ ] Clone layers from ArcGIS Online
 
 ### Workflow Integration
 - [ ] Complete Garmin → GIS → Garmin workflow
-- [ ] Complete ArcGIS Online → GPX → Garmin workflow
+- [ ] Complete ArcGIS Online → KML/GPX → Garmin workflow
 - [ ] Troubleshoot common issues
 - [ ] Organize files and projects properly
 
@@ -486,6 +539,9 @@ By completing this activity, demonstrate proficiency in:
 - **Solution:** Check Output Type matches data (Tracks vs Waypoints)
 
 ### Transfer Problems
+
+**Issue:** Pop-up when connecting: "The following items cannot be transferred: Waypoints, Routes, Tracks..."
+- **Solution:** Click OK to dismiss it. This is a known BaseCamp message and the transfer still works.
 
 **Issue:** Data won't transfer to device
 - **Solution:** Check device storage; verify USB connection; restart Basecamp

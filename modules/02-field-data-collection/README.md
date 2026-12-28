@@ -115,6 +115,13 @@ By the end of this module, you will be able to:
    - Installing BirdsEye satellite imagery
    - When to use handheld GPS vs DGNSS
 
+4b. [**🆕 Loading Placenames onto a Garmin Handheld**](./lessons/04b-placenames-to-garmin.md)
+   - **Illustrated step-by-step guide with a [video walkthrough](https://youtu.be/0yBIUm6zAPk)**
+   - ArcGIS Pro: trim fields with Export Features, export with Layer to KML
+   - Install BaseCamp, import the KML, and send placenames to the Garmin
+   - BaseCamp-only path for partners outside Quinhagak who receive a KML from Nalaquq
+   - Sending trails and routes the same way
+
 5. **Field Data Collection Techniques** *(In Development - Don't start yet)*
    - Best practices for consistent data collection
    - Taking useful field photos
@@ -149,6 +156,9 @@ By the end of this module, you will be able to:
 - [**Emlid RS3 Documentation**](https://docs.emlid.com/reachrs3/) - Complete reference
 - [**Emlid Flow App Guide**](https://docs.emlid.com/emlid-flow/survey-with-ef/points/collector/)
 - [**OPUS Workflow**](https://docs.emlid.com/reachrs3/base-setup/determining-base-position/online-post-processing-services/opus-workflow/)
+
+#### 🆕 Garmin Handheld GPS
+- **[Place Names Workflow 1.0](https://youtu.be/0yBIUm6zAPk) (6 min)**: ArcGIS Pro → KML → BaseCamp → Garmin ([chapter links](./lessons/04b-placenames-to-garmin.md#-video-walkthrough))
 
 #### Integration & Advanced
 - [**Survey123 + RS3 Integration**](https://docs.emlid.com/reachrs3/integration/arcgis-survey123/)
@@ -448,6 +458,7 @@ module-02-field-data-collection/
 │   ├── 02-offline-maps.md
 │   ├── 03-dgnss-field-collection.md
 │   ├── 04-handheld-garmin-collection.md
+│   ├── 04b-placenames-to-garmin.md
 │   ├── 05-field-techniques.md
 │   ├── 06-data-sync.md
 │   ├── 07-visualization.md

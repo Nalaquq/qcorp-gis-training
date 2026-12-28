@@ -104,6 +104,26 @@
 
 ---
 
+## Garmin Handheld GPS
+
+### Placenames to Garmin
+
+- [**Place Names Workflow 1.0**](https://youtu.be/0yBIUm6zAPk) - 6 min
+  - **Watch before the Garmin Data Transfer Workshop**
+  - Silent screen recording with on-screen captions
+  - ArcGIS Pro → Export Features → Layer to KML → BaseCamp → Garmin
+  - Companion guide with screenshots: [Lesson 4B](../lessons/04b-placenames-to-garmin.md)
+  - Chapters:
+    - [0:00](https://youtu.be/0yBIUm6zAPk?t=0) Open ArcGIS Pro and create a Map project
+    - [0:54](https://youtu.be/0yBIUm6zAPk?t=54) Add the placenames shapefile
+    - [2:06](https://youtu.be/0yBIUm6zAPk?t=126) Export Features, keeping only Name, OfficialDe, and Notes
+    - [3:12](https://youtu.be/0yBIUm6zAPk?t=192) Layer to KML
+    - [4:18](https://youtu.be/0yBIUm6zAPk?t=258) Import the KML into BaseCamp
+    - [5:00](https://youtu.be/0yBIUm6zAPk?t=300) Connect the Garmin and send places to the device
+    - [5:54](https://youtu.be/0yBIUm6zAPk?t=354) Eject the device
+
+---
+
 ## ESRI Training Courses
 
 ### Beginner
@@ -197,6 +217,10 @@
 → Skydio X10 Integration
 → How to Use Emlid Flow App
 
+**"I need to put placenames or trails on a Garmin"**
+→ **Place Names Workflow 1.0** (6 min)
+→ Then: [Lesson 4B](../lessons/04b-placenames-to-garmin.md) step-by-step screenshots
+
 **"I need to understand GPS accuracy"**
 → What is a Differential GPS? (2 min)
 → GPS 101: How GPS Works
@@ -237,6 +261,9 @@
 - [ ] **Reach RS3 Base and Rover Setup** (8 min) - REQUIRED
 - [ ] How to Use Emlid Flow App
 - [ ] GPS 101: How GPS Works (optional)
+
+### Garmin Data Transfer Workshop
+- [ ] **Place Names Workflow 1.0** (6 min) - REQUIRED
 
 ### Day 3: Advanced Integration
 - [ ] Survey123 Integration (RS3)
